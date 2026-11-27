@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Secretos y credenciales
+.env
+.env.*
+!*.env.example
+*credentials*.json
+*token*.json
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Configuración local de Streamlit
+.streamlit/secrets.toml
