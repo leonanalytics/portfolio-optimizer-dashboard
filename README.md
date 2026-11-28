@@ -1,23 +1,27 @@
 # Portfolio Optimizer & Investment Analytics
 
-A Python-based portfolio optimization and investment analytics project integrating Modern Portfolio Theory, risk measurement, walk-forward backtesting, and statistical robustness analysis.
+An interactive Python dashboard for portfolio optimization, financial risk analysis, walk-forward backtesting, and statistical validation.
 
 ## Project Overview
 
-This project develops an analytical framework to evaluate, optimize, and monitor a six-asset equity portfolio.
+This project explores portfolio construction and evaluation through Modern Portfolio Theory, quantitative risk metrics, historical backtesting, and statistical robustness analysis.
 
-The application combines portfolio construction, financial risk analysis, historical performance evaluation, and statistical validation through an interactive Streamlit dashboard.
+The interactive dashboard is built with Streamlit and Plotly. It presents portfolio analytics, model outputs, historical performance, and validation results in a unified interface.
 
 ## Asset Universe
 
-- Microsoft (MSFT)
-- JPMorgan Chase (JPM)
-- Exxon Mobil (XOM)
-- Johnson & Johnson (JNJ)
-- Coca-Cola (KO)
-- Caterpillar (CAT)
+The portfolio contains six US-listed equities:
 
-Historical market data is obtained using Yahoo Finance. The optimization dataset covers approximately three years of daily observations.
+| Company | Ticker |
+|---|---|
+| Microsoft | MSFT |
+| JPMorgan Chase | JPM |
+| Exxon Mobil | XOM |
+| Johnson & Johnson | JNJ |
+| Coca-Cola | KO |
+| Caterpillar | CAT |
+
+The underlying analysis uses approximately three years of historical daily market data obtained through Yahoo Finance.
 
 ## Key Features
 
@@ -27,7 +31,7 @@ Historical market data is obtained using Yahoo Finance. The optimization dataset
 - Maximum Sharpe ratio portfolio.
 - Mean-variance optimization using SciPy.
 - Efficient frontier with 50 target-return portfolios.
-- Portfolio composition and asset allocation analysis.
+- Portfolio allocation analysis.
 
 ### Risk Analytics
 - Annualized volatility and Sharpe ratio.
@@ -35,10 +39,10 @@ Historical market data is obtained using Yahoo Finance. The optimization dataset
 - Historical Value at Risk (VaR).
 - Conditional Value at Risk (CVaR).
 - Portfolio risk contribution.
-- Portfolio stress scenarios.
+- Financial stress scenarios.
 
-### Backtesting
-- Rolling and expanding walk-forward strategies.
+### Walk-Forward Backtesting
+- Rolling and expanding strategies.
 - Equal-weight benchmark comparison.
 - Transaction cost modeling.
 - Transaction cost sensitivity analysis.
@@ -51,8 +55,10 @@ Historical market data is obtained using Yahoo Finance. The optimization dataset
 - Bootstrap block-length sensitivity analysis.
 - Parameter and risk-free rate sensitivity analysis.
 
-### Interactive Dashboard
-The Streamlit application includes six sections:
+## Interactive Dashboard
+
+The Streamlit application contains six sections:
+
 1. Executive Summary
 2. Portfolio Optimization
 3. Performance and Risk
@@ -80,12 +86,13 @@ The maximum Sharpe ratio portfolio produced the following in-sample estimates:
 | MSFT | 13.79% |
 | CAT | 8.34% |
 | KO | 6.82% |
+| **Total** | **100.00%** |
 
-These are historical model outputs, not investment recommendations or forecasts.
+These figures are historical model estimates, not forecasts or investment recommendations.
 
 ## Walk-Forward Backtesting
 
-The latest walk-forward evaluation contains 375 daily observations, from June 3, 2025, to November 27, 2026.
+The latest evaluation covers 375 daily observations, from June 3, 2025, to November 27, 2026.
 
 | Metric | Rolling | Expanding | Equal Weight |
 |---|---:|---:|---:|
@@ -94,9 +101,9 @@ The latest walk-forward evaluation contains 375 daily observations, from June 3,
 | Annualized volatility | 12.97% | 13.88% | 10.85% |
 | Sharpe ratio | 1.8134 | 1.5587 | 2.2755 |
 
-In this evaluation period, the equal-weight benchmark outperformed both optimized strategies in CAGR and Sharpe ratio.
+During this evaluation period, the equal-weight benchmark outperformed both optimized strategies in CAGR and Sharpe ratio.
 
-This result is reported transparently rather than presenting optimization as inherently superior.
+This result is reported transparently rather than assuming that portfolio optimization necessarily produces superior performance.
 
 ## Technology Stack
 
@@ -112,10 +119,11 @@ This result is reported transparently rather than presenting optimization as inh
 ## Repository Structure
 
 ```text
-Portfolio_Optimizer_Dashboard/
+portfolio-optimizer-dashboard/
 ├── app.py
 ├── requirements.txt
 ├── README.md
+├── .gitignore
 └── data/
     ├── backtest_expanding.csv
     ├── backtest_rolling.csv
@@ -133,24 +141,50 @@ Portfolio_Optimizer_Dashboard/
 
 ## Installation and Execution
 
-Clone the repository:
+### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
-cd Portfolio_Optimizer_Dashboard
+git clone https://github.com/leonanalytics/portfolio-optimizer-dashboard.git
+cd portfolio-optimizer-dashboard
 ```
 
-Install dependencies:
+### 2. Create a virtual environment
+
+Windows:
 
 ```bash
-pip install -r requirements.txt
+python -m venv .venv
+.venv\Scripts\activate
 ```
 
-Run the dashboard:
+macOS / Linux:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+### 3. Install dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### 4. Run the dashboard
 
 ```bash
 streamlit run app.py
 ```
+
+The application will be available locally in your browser.
+
+## Data and Reproducibility
+
+This repository includes the CSV datasets consumed by the Streamlit dashboard.
+
+The dashboard reads these local files and does not require a new Yahoo Finance download when launched.
+
+The notebook and analytical workflow used to generate the underlying research outputs are maintained separately from this dashboard repository.
 
 ## Methodological Considerations and Limitations
 
@@ -165,3 +199,5 @@ streamlit run app.py
 ## Author
 
 Developed as a personal project applying Python to portfolio management, financial analysis, quantitative methods, and investment risk assessment.
+
+GitHub: [@leonanalytics](https://github.com/leonanalytics)
