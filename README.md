@@ -153,24 +153,38 @@ This result is reported transparently rather than assuming that portfolio optimi
 ## Repository Structure
 
 ```text
+
 portfolio-optimizer-dashboard/
+├── .devcontainer/
+│   └── devcontainer.json
 ├── app.py
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
-└── data/
-    ├── backtest_expanding.csv
-    ├── backtest_rolling.csv
-    ├── comparacion_walk_forward.csv
-    ├── composicion_portafolio.csv
-    ├── contribucion_riesgo.csv
-    ├── frontera_eficiente.csv
-    ├── intervalos_bootstrap.csv
-    ├── precios_historicos.csv
-    ├── rendimientos_historicos.csv
-    ├── resultados_bootstrap.csv
-    ├── resultados_optimizacion.csv
-    └── sensibilidad_bootstrap.csv
+├── data/
+│   ├── backtest_expanding.csv
+│   ├── backtest_rolling.csv
+│   ├── comparacion_walk_forward.csv
+│   ├── composicion_portafolio.csv
+│   ├── contribucion_riesgo.csv
+│   ├── frontera_eficiente.csv
+│   ├── intervalos_bootstrap.csv
+│   ├── precios_historicos.csv
+│   ├── rendimientos_historicos.csv
+│   ├── resultados_bootstrap.csv
+│   ├── resultados_optimizacion.csv
+│   └── sensibilidad_bootstrap.csv
+└── screenshots/
+    ├── 01_resumen_ejecutivo.png
+    ├── 02_optimizacion01.png
+    ├── 02_optimizacion02.png
+    ├── 03_rendimiento_riesgo.png
+    ├── 03_rendimiento_riesgo01.png
+    ├── 04_backtesting.png
+    ├── 05_validacion_estadistica.png
+    ├── 05_validacion_estadistica01.png
+    └── 06_datos_proyecto.png
+
 ```
 
 ## Installation and Execution
