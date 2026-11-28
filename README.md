@@ -66,6 +66,40 @@ The Streamlit application contains six sections:
 5. Statistical Validation
 6. Project Data Explorer
 
+### Dashboard Screenshots
+
+The following screenshots showcase the interactive dashboard and its main analytical modules.
+
+#### 1. Executive Summary
+
+![Executive Summary](screenshots/01_resumen_ejecutivo.png)
+
+#### 2. Portfolio Optimization
+
+![Portfolio Optimization](screenshots/02_optimizacion01.png)
+
+![Optimization Analysis](screenshots/02_optimizacion02.png)
+
+#### 3. Performance and Risk
+
+![Performance and Risk](screenshots/03_rendimiento_riesgo.png)
+
+![Risk Analysis](screenshots/03_rendimiento_riesgo01.png)
+
+#### 4. Backtesting
+
+![Walk-Forward Backtesting](screenshots/04_backtesting.png)
+
+#### 5. Statistical Validation
+
+![Statistical Validation](screenshots/05_validacion_estadistica.png)
+
+![Bootstrap Analysis](screenshots/05_validacion_estadistica01.png)
+
+#### 6. Project Data Explorer
+
+![Project Data Explorer](screenshots/06_datos_proyecto.png)
+
 ## Optimization Results
 
 The maximum Sharpe ratio portfolio produced the following in-sample estimates:
